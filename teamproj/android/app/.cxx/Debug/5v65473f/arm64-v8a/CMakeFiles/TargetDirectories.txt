@@ -1,0 +1,2 @@
+C:/Users/tyler/TeamTKMBC/teamproj/android/app/.cxx/Debug/5v65473f/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/tyler/TeamTKMBC/teamproj/android/app/.cxx/Debug/5v65473f/arm64-v8a/CMakeFiles/rebuild_cache.dir

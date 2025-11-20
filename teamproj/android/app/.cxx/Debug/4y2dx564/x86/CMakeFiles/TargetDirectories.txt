@@ -1,0 +1,2 @@
+/Users/btzenker/Desktop/TeamTKMBC/teamproj/android/app/.cxx/Debug/4y2dx564/x86/CMakeFiles/edit_cache.dir
+/Users/btzenker/Desktop/TeamTKMBC/teamproj/android/app/.cxx/Debug/4y2dx564/x86/CMakeFiles/rebuild_cache.dir

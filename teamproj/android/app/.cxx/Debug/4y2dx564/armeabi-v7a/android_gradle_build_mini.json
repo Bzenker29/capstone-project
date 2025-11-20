@@ -1,0 +1,20 @@
+{
+  "buildFiles": [
+    "/Users/btzenker/development/flutter/packages/flutter_tools/gradle/src/main/groovy/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/btzenker/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/btzenker/Desktop/TeamTKMBC/teamproj/android/app/.cxx/Debug/4y2dx564/armeabi-v7a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/btzenker/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/btzenker/Desktop/TeamTKMBC/teamproj/android/app/.cxx/Debug/4y2dx564/armeabi-v7a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {}
+}

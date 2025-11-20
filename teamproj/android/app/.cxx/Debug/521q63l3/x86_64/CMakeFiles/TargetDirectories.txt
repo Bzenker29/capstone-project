@@ -1,0 +1,2 @@
+/Users/charlottebaker/Desktop/TeamTKMBC/teamproj/android/app/.cxx/Debug/521q63l3/x86_64/CMakeFiles/edit_cache.dir
+/Users/charlottebaker/Desktop/TeamTKMBC/teamproj/android/app/.cxx/Debug/521q63l3/x86_64/CMakeFiles/rebuild_cache.dir

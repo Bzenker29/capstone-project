@@ -1,0 +1,2 @@
+C:/Users/Matthew/Desktop/cap2/TeamTKMBC/teamproj/android/app/.cxx/Debug/6o17351i/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/Matthew/Desktop/cap2/TeamTKMBC/teamproj/android/app/.cxx/Debug/6o17351i/armeabi-v7a/CMakeFiles/rebuild_cache.dir

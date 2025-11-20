@@ -1,0 +1,28 @@
+{
+  "buildFiles": [
+    "/Users/charlottebaker/Desktop/flutter/packages/flutter_tools/gradle/src/main/groovy/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/charlottebaker/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/charlottebaker/Desktop/TeamTKMBC/teamproj/android/app/.cxx/Debug/165l2n4g/armeabi-v7a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/charlottebaker/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/charlottebaker/Desktop/TeamTKMBC/teamproj/android/app/.cxx/Debug/165l2n4g/armeabi-v7a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {},
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "/Users/charlottebaker/Library/Android/sdk/ndk/26.3.11579264/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang.lld",
+      "cppCompilerExecutable": "/Users/charlottebaker/Library/Android/sdk/ndk/26.3.11579264/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++.lld"
+    }
+  },
+  "cFileExtensions": [],
+  "cppFileExtensions": []
+}

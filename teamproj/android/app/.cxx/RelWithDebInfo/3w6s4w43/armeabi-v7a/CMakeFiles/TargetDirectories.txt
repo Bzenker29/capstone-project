@@ -1,0 +1,2 @@
+C:/Users/Matthew/Desktop/cap2/TeamTKMBC/teamproj/android/app/.cxx/RelWithDebInfo/3w6s4w43/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/Matthew/Desktop/cap2/TeamTKMBC/teamproj/android/app/.cxx/RelWithDebInfo/3w6s4w43/armeabi-v7a/CMakeFiles/rebuild_cache.dir

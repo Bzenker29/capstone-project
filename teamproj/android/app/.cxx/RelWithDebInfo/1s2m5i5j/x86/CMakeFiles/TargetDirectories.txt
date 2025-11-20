@@ -1,0 +1,2 @@
+C:/Users/Matthew/Desktop/cap2/TeamTKMBC/teamproj/android/app/.cxx/RelWithDebInfo/1s2m5i5j/x86/CMakeFiles/edit_cache.dir
+C:/Users/Matthew/Desktop/cap2/TeamTKMBC/teamproj/android/app/.cxx/RelWithDebInfo/1s2m5i5j/x86/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,2 @@
+C:/Users/kesha/CSCE490/TeamTKMBC/teamproj/android/app/.cxx/RelWithDebInfo/g280206w/x86/CMakeFiles/edit_cache.dir
+C:/Users/kesha/CSCE490/TeamTKMBC/teamproj/android/app/.cxx/RelWithDebInfo/g280206w/x86/CMakeFiles/rebuild_cache.dir
